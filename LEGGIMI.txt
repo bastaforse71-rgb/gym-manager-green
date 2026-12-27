@@ -1,0 +1,17 @@
+GYM MANAGER GREEN — prima versione
+
+COME APRIRLA
+1. Estrai lo ZIP sul computer.
+2. Apri index.html con Chrome, Edge o Firefox per provare l'app.
+3. Per installarla come app Android, pubblica la cartella su un hosting HTTPS (ad esempio GitHub Pages) e apri il link con Chrome.
+4. In Chrome su Android: menu ⋮ > Aggiungi a schermata Home / Installa app.
+
+FUNZIONI
+- Tre schede iniziali modificabili nel codice: lunedì, mercoledì e venerdì.
+- Serie, ripetizioni, carichi e completamento esercizi.
+- Timer recuperi personalizzabile.
+- Storico locale ed esportazione JSON.
+
+NOTA
+Questa è una prima versione. I dati sono salvati nel browser del dispositivo tramite localStorage; non si sincronizzano automaticamente tra dispositivi.
+Gli esercizi sono una bozza iniziale: concorda la scheda definitiva e la tecnica con l'istruttore della palestra.
